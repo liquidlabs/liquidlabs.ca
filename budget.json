@@ -38,7 +38,7 @@
       },
       {
         "resourceType": "document",
-        "budget": 30
+        "budget": 50
       },
       {
         "resourceType": "total",
@@ -56,7 +56,7 @@
       },
       {
         "resourceType": "image",
-        "budget": 25
+        "budget": 40
       },
       {
         "resourceType": "font",

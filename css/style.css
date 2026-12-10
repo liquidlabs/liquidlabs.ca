@@ -765,15 +765,17 @@ h1, h2, h3, h4, h5, h6 {
   font-size: 14px;
 }
 
-/* Android Projects Section
+/* Android & Web Projects Sections
 --------------------------------*/
-#android-projects {
+#android-projects,
+#web-projects {
   background: var(--bg-surface);
   background-size: cover;
   padding: 60px 0 40px 0;
 }
 
-#android-projects .box {
+#android-projects .box,
+#web-projects .box {
   padding: 30px;
   position: relative;
   overflow: hidden;
@@ -786,11 +788,13 @@ h1, h2, h3, h4, h5, h6 {
   text-align: center;
 }
 
-#android-projects .box:hover {
+#android-projects .box:hover,
+#web-projects .box:hover {
   transform: scale(1.04);
 }
 
-#android-projects .icon {
+#android-projects .icon,
+#web-projects .icon {
   margin: 0 auto 15px auto;
   padding-top: 12px;
   display: inline-block;
@@ -800,41 +804,48 @@ h1, h2, h3, h4, h5, h6 {
   height: 180px;
 }
 
-#android-projects .icon img.app-icon {
+#android-projects .icon img.app-icon,
+#web-projects .icon img.app-icon {
   width: 100%;
   height: 100%;
   border-radius: 22px;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-#android-projects .icon img.app-icon:hover {
+#android-projects .icon img.app-icon:hover,
+#web-projects .icon img.app-icon:hover {
   transform: scale(1.06);
   box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.2), 
               0 0 1rem rgba(48, 105, 176, 0.3);
 }
 
-#android-projects .title {
+#android-projects .title,
+#web-projects .title {
   font-weight: 700;
   margin-bottom: 15px;
   font-size: 18px;
 }
 
-#android-projects .title a {
+#android-projects .title a,
+#web-projects .title a {
   color: var(--text-heading);
 }
 
-#android-projects .box:hover .title a {
+#android-projects .box:hover .title a,
+#web-projects .box:hover .title a {
   color: #3069B0;
 }
 
-#android-projects .description {
+#android-projects .description,
+#web-projects .description {
   font-size: 14px;
   line-height: 24px;
   text-align: center;
   margin-bottom: 0;
 }
 
-#android-projects .box .btn-get-started {
+#android-projects .box .btn-get-started,
+#web-projects .box .btn-get-started {
   font-family: "Poppins", sans-serif;
   text-transform: uppercase;
   font-weight: 500;
@@ -848,7 +859,8 @@ h1, h2, h3, h4, h5, h6 {
   color: #3069B0;
 }
 
-#android-projects .box .btn-get-started:hover {
+#android-projects .box .btn-get-started:hover,
+#web-projects .box .btn-get-started:hover {
   background: #3069B0;
   color: #fff;
 }
