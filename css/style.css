@@ -776,11 +776,14 @@ h1, h2, h3, h4, h5, h6 {
 
 #android-projects .box,
 #web-projects .box {
-  padding: 30px;
+  padding: 24px 20px;
   position: relative;
   overflow: hidden;
   border-radius: 10px;
-  margin: 0 10px 40px 10px;
+  margin: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
   box-shadow: var(--card-shadow);
@@ -795,20 +798,19 @@ h1, h2, h3, h4, h5, h6 {
 
 #android-projects .icon,
 #web-projects .icon {
-  margin: 0 auto 15px auto;
-  padding-top: 12px;
+  margin: 0 auto 18px auto;
   display: inline-block;
   text-align: center;
   border-radius: 50%;
-  width: 180px;
-  height: 180px;
+  width: 128px;
+  height: 128px;
 }
 
 #android-projects .icon img.app-icon,
 #web-projects .icon img.app-icon {
   width: 100%;
   height: 100%;
-  border-radius: 22px;
+  border-radius: 20px;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -822,7 +824,7 @@ h1, h2, h3, h4, h5, h6 {
 #android-projects .title,
 #web-projects .title {
   font-weight: 700;
-  margin-bottom: 15px;
+  margin-bottom: 12px;
   font-size: 18px;
 }
 
@@ -842,6 +844,12 @@ h1, h2, h3, h4, h5, h6 {
   line-height: 24px;
   text-align: center;
   margin-bottom: 0;
+}
+
+#android-projects .box .mt-3,
+#web-projects .box .mt-3 {
+  margin-top: auto !important;
+  padding-top: 18px;
 }
 
 #android-projects .box .btn-get-started,
@@ -874,11 +882,14 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 #services .box {
-  padding: 50px 20px;
-  margin-bottom: 50px;
+  padding: 50px 20px 30px;
+  margin-bottom: 0;
   text-align: center;
   border: 1px solid var(--border-subtle);
-  height: 200px;
+  min-height: 200px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
   position: relative;
   background: var(--bg-service-card);
 }
