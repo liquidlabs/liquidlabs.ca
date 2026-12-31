@@ -587,6 +587,10 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* Native <dialog> Mobile Nav Drawer */
+#mobile-nav-dialog:not([open]) {
+  display: none;
+}
+
 #mobile-nav-dialog {
   inset: 0;
   width: min(280px, 82vw);
