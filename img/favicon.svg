@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="72%" stop-color="#F1F6FB"/>
+      <stop offset="100%" stop-color="#DCE8F4"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="8" width="496" height="496" rx="108" fill="url(#bg)" stroke="#3069B0" stroke-opacity="0.22" stroke-width="10"/>
+  <g transform="translate(66.0,141.0) scale(0.3800)">
+    <polygon points="200,200 300,0 400,200" fill="#3A5F85" stroke="#3A5F85" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="600,200 700,0 800,200" fill="#95B4CC" stroke="#95B4CC" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="100,400 200,200 300,400" fill="#5D83A8" stroke="#5D83A8" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="200,200 400,200 300,400" fill="#6E94B8" stroke="#6E94B8" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="300,400 400,200 500,400" fill="#4E7499" stroke="#4E7499" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="500,400 600,200 700,400" fill="#3A5F85" stroke="#3A5F85" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="600,200 800,200 700,400" fill="#6E94B8" stroke="#6E94B8" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="700,400 800,200 900,400" fill="#5D83A8" stroke="#5D83A8" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="0,600 100,400 200,600" fill="#3A5F85" stroke="#3A5F85" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="100,400 300,400 200,600" fill="#2F5073" stroke="#2F5073" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="300,400 500,400 400,600" fill="#95B4CC" stroke="#95B4CC" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="400,600 500,400 600,600" fill="#5D83A8" stroke="#5D83A8" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="500,400 700,400 600,600" fill="#6E94B8" stroke="#6E94B8" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="700,400 900,400 800,600" fill="#3A5F85" stroke="#3A5F85" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="800,600 900,400 1000,600" fill="#4E7499" stroke="#4E7499" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+</svg>

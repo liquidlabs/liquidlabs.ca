@@ -8,7 +8,8 @@ Static website for **Liquid Labs Inc.**, deployed to GitHub Pages from `master` 
   - Styles & scripts: `css/style.css`, `js/main.js`, `lib/bootstrap/css/bootstrap.min.css`, `lib/font-awesome/css/font-awesome.min.css`
 - **Android app subpages (`android/<app>/`)**: 11 app directories (`index.html`, `privacy.html`, `terms-of-service.html`)
   - Shared stylesheet & script: `css/android-app.css`, `js/navbar-toggle.js` (do **not** re-introduce Bootstrap JS, jQuery, or per-folder `sticky-footer-navbar.css` files)
-- **Assets & Config**: `img/` (WebP primary assets with PNG/JPG fallbacks), `site.webmanifest`, `sitemap.xml`, `robots.txt`, `budget.json`
+- **Web project subpages (`web/<app>/`)**: 4 project directories (`camp-mate`, `canadian-mortgage`, `device-catalog`, `family-flow`), sharing `css/android-app.css` and `js/navbar-toggle.js`
+- **Assets & Config**: `img/` (WebP primary assets with PNG/JPG fallbacks, plus `img/banner-concepts/` pure-SVG 4K header masters and `img/developer-icons/` pure-SVG `512×512` developer icon options), `site.webmanifest`, `sitemap.xml`, `robots.txt`, `budget.json`
 - **CI**: `.github/workflows/lighthouse-ci.yml` runs Lighthouse CI against `master` and PRs using `budget.json`
 
 ## Web Standards & Guidelines
@@ -34,4 +35,4 @@ Static website for **Liquid Labs Inc.**, deployed to GitHub Pages from `master` 
    ```sh
    npx -y modern-web-guidance@latest legacy-scan . --json
    ```
-3. **Verify pages & budgets**: Confirm HTTP 200 across `/`, `/privacy-policy.html`, and `/android/*/` pages, and check `wc -c index.html` stays below `30720`.
+3. **Verify pages & budgets**: Confirm HTTP 200 across `/`, `/privacy-policy.html`, `/android/*/`, and `/web/*/` pages, and check `wc -c index.html` stays below `30720`.

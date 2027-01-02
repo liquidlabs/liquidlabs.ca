@@ -149,4 +149,10 @@ document.addEventListener('DOMContentLoaded', () => {
       cookieBanner.style.display = 'none';
     });
   }
+
+  // Dynamic footer copyright year without document.write
+  const copyrightYear = document.getElementById('copyright-year');
+  if (copyrightYear) {
+    copyrightYear.textContent = String(new Date().getFullYear());
+  }
 });
