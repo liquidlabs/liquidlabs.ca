@@ -26,7 +26,10 @@
       <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#081229" flood-opacity="0.45"/>
     </filter>
     <filter id="textShadow" x="-15%" y="-25%" width="130%" height="150%">
-      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#091533" flood-opacity="0.42"/>
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#091533" flood-opacity="0.48"/>
+    </filter>
+    <filter id="taglineShadow" x="-15%" y="-35%" width="130%" height="170%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#07132E" flood-opacity="0.72"/>
     </filter>
   </defs>
 
@@ -35,8 +38,8 @@
     <rect width="4096" height="2304" fill="url(#skyGrad)"/>
     <rect width="4096" height="2304" fill="url(#horizonGlow)"/>
     <!-- Subtle geometric sun/halo ring behind horizon -->
-    <circle cx="2048.0" cy="1660" r="640" fill="#DDF3FC" fill-opacity="0.09"/>
-    <circle cx="2048.0" cy="1660" r="460" fill="#EBF8FD" fill-opacity="0.11"/>
+    <circle cx="2048.0" cy="1750" r="620" fill="#DDF3FC" fill-opacity="0.09"/>
+    <circle cx="2048.0" cy="1750" r="440" fill="#EBF8FD" fill-opacity="0.11"/>
   </g>
 
   <!-- Stars -->
@@ -285,11 +288,14 @@
       <polygon points="800,600 900,400 1000,600" fill="#527B9E" stroke="#527B9E" stroke-width="1.6" stroke-linejoin="round"/>
       <path d="M 0,600 L 300,0 L 500,400 L 700,0 L 1000,600 L 800,600 L 700,400 L 600,600 L 400,600 L 300,400 L 200,600 Z" fill="url(#markLight)" fill-opacity="0.28" stroke="#E5F4FC" stroke-opacity="0.32" stroke-width="2" stroke-linejoin="round"/>
     </g>
-    <text x="2048.0" y="1262" text-anchor="middle" fill="#FFFFFF" filter="url(#textShadow)"
-          font-family="'Avenir Next', 'Poppins', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="254" font-weight="700" letter-spacing="8">Liquid Labs</text>
-    <text x="2048.0" y="1400" text-anchor="middle" fill="#E1F2FB" filter="url(#textShadow)"
-          font-family="'Avenir Next', 'Poppins', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="78" font-weight="400" letter-spacing="4">Exploration via experimentation...</text>
-    <text x="2048.0" y="2110" text-anchor="middle" fill="#8CC5E3" fill-opacity="0.72"
-          font-family="'Avenir Next', 'Poppins', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="600" letter-spacing="14">QUALITY PRODUCT BUILDERS  &#8226;  SINCE 2011</text>
+    <text x="2048.0" y="1256" text-anchor="middle" fill="#FFFFFF" filter="url(#textShadow)"
+          font-family="'Avenir Next', 'Poppins', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="256" font-weight="700" letter-spacing="8">Liquid Labs</text>
+    <!-- Soft translucent scrim pill for crisp tagline contrast over the horizon glow -->
+    <rect x="1228.0" y="1332" width="1640" height="128" rx="64"
+          fill="#0B1C3D" fill-opacity="0.52" stroke="#D8F0FA" stroke-opacity="0.32" stroke-width="2.5"/>
+    <text x="2048.0" y="1421" text-anchor="middle" fill="#FFFFFF" filter="url(#taglineShadow)"
+          font-family="'Avenir Next', 'Poppins', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="80" font-weight="600" letter-spacing="3.5">Exploration via experimentation...</text>
+    <text x="2048.0" y="2112" text-anchor="middle" fill="#CBE6F5" fill-opacity="0.90"
+          font-family="'Avenir Next', 'Poppins', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="14">QUALITY PRODUCT BUILDERS  &#8226;  SINCE 2011</text>
   </g>
 </svg>
