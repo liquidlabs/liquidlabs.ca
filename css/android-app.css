@@ -487,19 +487,18 @@ main h3 {
   flex-shrink: 0;
 }
 
-img[src*="liquid-labs-banner-image"] {
+img[src*="liquid-labs-banner-image"],
+.banner-blueprint {
   max-width: 680px;
   width: 100%;
+  height: auto;
   border-radius: 0.75rem;
+  border-color: var(--border-color) !important;
 }
 
 @media (prefers-color-scheme: dark) {
   .footer img[alt*="Liquid Labs"] {
     filter: invert(1) hue-rotate(180deg) brightness(1.15);
-  }
-
-  img[src*="liquid-labs-banner-image"] {
-    filter: invert(0.92) hue-rotate(180deg);
   }
 }
 

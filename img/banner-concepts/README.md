@@ -24,13 +24,13 @@ Target slot: **Developer page header image**
 | # | Concept | Description | SVG Master | Play Store Upload File | Size |
 |---|---|---|---|---|---|
 | 1 | **Prism Constellation** | Deep navy studio backdrop with subtle dot matrix, drifting triangle shards, and glowing mark | `01-prism-constellation.svg` (50 KB) | `01-prism-constellation.jpg` (RGB JPEG) | 356 KB |
-| 2 | **Geometric Blueprint** | Technical drafting grid, compass rings, device wireframes, and Oshawa coordinates | `02-geometric-blueprint.svg` (24 KB) | `02-geometric-blueprint.jpg` (RGB JPEG) | 656 KB |
+| 2 | **Geometric Blueprint** | Technical drafting grid, compass rings, device wireframes, and Oshawa coordinates | `02-geometric-blueprint.svg` (24 KB), `02-geometric-blueprint-light.svg` (24 KB) | `02-geometric-blueprint.jpg` (RGB JPEG) | 656 KB |
 | 3 | **Low-Poly Horizon** | Twilight sky with layered faceted mountain ridges echoing the M mark, plus a subtle translucent scrim pill for tagline contrast | `03-lowpoly-horizon.svg` (41 KB) | `03-lowpoly-horizon.png` (24-bit RGB PNG) | 1.6 MB |
 | 4 | **Ecosystem Halo** | Frosted center card with orbiting evergreen category tiles (`WEATHER`, `AI & CODE`, `UTILITIES`, `E-INK`, `LEARNING`, `DEVICES`) | `04-ecosystem-halo.svg` (12 KB) | `04-ecosystem-halo.jpg` (RGB JPEG) | 359 KB |
 
 Concepts #1, #2, and #4 are exported as high-quality RGB JPEGs because smooth 4K gradients pushed their lossless PNGs over Google Play's 2 MB limit. Concept #3 stays under 2 MB as a 24-bit RGB PNG.
 
-These assets are kept separate from live site pages (`index.html`, `privacy-policy.html`, `android/*`, `web/*`) and `../liquid-labs-banner-image.*`, so they do not affect production pages or Lighthouse CI budgets.
+These concept masters are kept separate from `index.html` and `../liquid-labs-banner-image.*`. Optimized `1360×765` (2× Retina for `max-width: 680px`) dark and light exports of **#2 Geometric Blueprint** live in `../liquid-labs-banner-blueprint-{dark,light}.{webp,jpg}` (`~39–42 KB` WebP) and are used via `<picture media="(prefers-color-scheme: dark)">` on the 19 Android and web project subpages.
 
 ## Previewing
 
