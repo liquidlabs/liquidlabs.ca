@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Liquid Labs — Google Play Store Banner Concepts (4096×2304)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0c0f16;
+      --card: #141925;
+      --border: #252f44;
+      --text: #eef2f7;
+      --muted: #98a4b8;
+      --accent: #6aa4e8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Avenir Next", "Segoe UI", sans-serif;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    h1 { margin: 0 0 4px; font-size: 1.4rem; }
+    p.sub { margin: 0; color: var(--muted); font-size: 0.92rem; }
+    label.toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 10px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      user-select: none;
+      font-size: 0.9rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(560px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .frame {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      overflow: hidden;
+    }
+    .frame img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+    .safezone {
+      position: absolute;
+      inset: 15%;
+      border: 2px dashed #34d399;
+      box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.25);
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+    .safezone::after {
+      content: "Center 70% Safe Zone";
+      position: absolute;
+      top: 8px;
+      left: 10px;
+      background: rgba(16, 185, 129, 0.9);
+      color: #041b11;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 4px;
+      letter-spacing: 0.04em;
+    }
+    body.show-safe .safezone { opacity: 1; }
+    .meta {
+      padding: 14px 18px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+    .meta h2 { margin: 0 0 3px; font-size: 1.05rem; }
+    .meta .desc { color: var(--muted); font-size: 0.85rem; }
+    .links { display: flex; gap: 10px; flex-shrink: 0; }
+    .links a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 5px 10px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+    }
+    .links a:hover { border-color: var(--accent); }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Liquid Labs — Google Play Header Banner Concepts</h1>
+      <p class="sub">Pure-SVG masters rendered at 4096×2304 (16:9, opaque RGB, Play Store spec ≤ 2 MB).</p>
+    </div>
+    <label class="toggle">
+      <input type="checkbox" id="safeToggle">
+      Show 15% safe-zone overlay (center 70%)
+    </label>
+  </header>
+
+  <main class="grid">
+    <article class="card">
+      <div class="frame">
+        <img src="01-prism-constellation.svg" alt="Prism Constellation Banner">
+        <div class="safezone"></div>
+      </div>
+      <div class="meta">
+        <div>
+          <h2>1. Prism Constellation</h2>
+          <div class="desc">Deep navy studio backdrop, drifting logo shards &amp; glow</div>
+        </div>
+        <div class="links">
+          <a href="01-prism-constellation.svg">SVG</a>
+          <a href="01-prism-constellation.jpg">JPG (4K)</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="frame">
+        <img src="02-geometric-blueprint.svg" alt="Geometric Blueprint Banner">
+        <div class="safezone"></div>
+      </div>
+      <div class="meta">
+        <div>
+          <h2>2. Geometric Blueprint</h2>
+          <div class="desc">Drafting grid, compass rings, device wireframes &amp; coordinates</div>
+        </div>
+        <div class="links">
+          <a href="02-geometric-blueprint.svg">SVG</a>
+          <a href="02-geometric-blueprint.jpg">JPG (4K)</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="frame">
+        <img src="03-lowpoly-horizon.svg" alt="Low-Poly Horizon Banner">
+        <div class="safezone"></div>
+      </div>
+      <div class="meta">
+        <div>
+          <h2>3. Low-Poly Horizon</h2>
+          <div class="desc">Faceted mountain ranges echoing the M mark at twilight</div>
+        </div>
+        <div class="links">
+          <a href="03-lowpoly-horizon.svg">SVG</a>
+          <a href="03-lowpoly-horizon.png">PNG (4K)</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="frame">
+        <img src="04-ecosystem-halo.svg" alt="Ecosystem Halo Banner">
+        <div class="safezone"></div>
+      </div>
+      <div class="meta">
+        <div>
+          <h2>4. Ecosystem Halo</h2>
+          <div class="desc">Center glass card with orbiting evergreen category tiles</div>
+        </div>
+        <div class="links">
+          <a href="04-ecosystem-halo.svg">SVG</a>
+          <a href="04-ecosystem-halo.jpg">JPG (4K)</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <script>
+    document.getElementById('safeToggle').addEventListener('change', (e) => {
+      document.body.classList.toggle('show-safe', e.target.checked);
+    });
+  </script>
+</body>
+</html>
