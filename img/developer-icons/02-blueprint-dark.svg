@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="72%">
+      <stop offset="0%" stop-color="#153B5E"/>
+      <stop offset="62%" stop-color="#0C2138"/>
+      <stop offset="100%" stop-color="#071525"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#5DB4E5" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#5DB4E5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#glow)"/>
+  <g stroke="#7CC4E8" stroke-opacity="0.13" stroke-width="1.5">
+    <line x1="0" y1="0" x2="0" y2="512"/><line x1="0" y1="0" x2="512" y2="0"/><line x1="64" y1="0" x2="64" y2="512"/><line x1="0" y1="64" x2="512" y2="64"/><line x1="128" y1="0" x2="128" y2="512"/><line x1="0" y1="128" x2="512" y2="128"/><line x1="192" y1="0" x2="192" y2="512"/><line x1="0" y1="192" x2="512" y2="192"/><line x1="256" y1="0" x2="256" y2="512"/><line x1="0" y1="256" x2="512" y2="256"/><line x1="320" y1="0" x2="320" y2="512"/><line x1="0" y1="320" x2="512" y2="320"/><line x1="384" y1="0" x2="384" y2="512"/><line x1="0" y1="384" x2="512" y2="384"/><line x1="448" y1="0" x2="448" y2="512"/><line x1="0" y1="448" x2="512" y2="448"/><line x1="512" y1="0" x2="512" y2="512"/><line x1="0" y1="512" x2="512" y2="512"/>
+  </g>
+  <g fill="none" stroke="#98D0E7">
+    <circle cx="256" cy="256" r="204" stroke-opacity="0.28" stroke-width="2"/>
+    <circle cx="256" cy="256" r="224" stroke-opacity="0.14" stroke-width="1.5" stroke-dasharray="6 9"/>
+    <line x1="256" y1="0" x2="256" y2="512" stroke-opacity="0.10" stroke-width="1.5" stroke-dasharray="8 8"/>
+    <line x1="0" y1="256" x2="512" y2="256" stroke-opacity="0.10" stroke-width="1.5" stroke-dasharray="8 8"/>
+  </g>
+  <g transform="translate(93.0,154.2) scale(0.3260)">
+    <polygon points="200,200 300,0 400,200" fill="#26588D" stroke="#26588D" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="600,200 700,0 800,200" fill="#9BD5EE" stroke="#9BD5EE" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="100,400 200,200 300,400" fill="#4E8BBF" stroke="#4E8BBF" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="200,200 400,200 300,400" fill="#65A1CF" stroke="#65A1CF" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="300,400 400,200 500,400" fill="#3E73A8" stroke="#3E73A8" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="500,400 600,200 700,400" fill="#26588D" stroke="#26588D" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="600,200 800,200 700,400" fill="#65A1CF" stroke="#65A1CF" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="700,400 800,200 900,400" fill="#4E8BBF" stroke="#4E8BBF" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="0,600 100,400 200,600" fill="#26588D" stroke="#26588D" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="100,400 300,400 200,600" fill="#1F4B7A" stroke="#1F4B7A" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="300,400 500,400 400,600" fill="#9BD5EE" stroke="#9BD5EE" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="400,600 500,400 600,600" fill="#4E8BBF" stroke="#4E8BBF" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="500,400 700,400 600,600" fill="#65A1CF" stroke="#65A1CF" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="700,400 900,400 800,600" fill="#26588D" stroke="#26588D" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="800,600 900,400 1000,600" fill="#3E73A8" stroke="#3E73A8" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M 0,600 L 300,0 L 500,400 L 700,0 L 1000,600 L 800,600 L 700,400 L 600,600 L 400,600 L 300,400 L 200,600 Z" fill="none" stroke="#E0F4FC" stroke-opacity="0.78" stroke-width="8" stroke-linejoin="round"/>
+  </g>
+</svg>

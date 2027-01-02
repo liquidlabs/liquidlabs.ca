@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#274E82"/>
+      <stop offset="52%" stop-color="#14284E"/>
+      <stop offset="100%" stop-color="#0B132C"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="54%" r="42%">
+      <stop offset="0%" stop-color="#98D0E7" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#3069B0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#171B54" stop-opacity="0.25"/>
+    </linearGradient>
+    <filter id="markGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#060D20" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#glow)"/>
+  <!-- Subtle concentric horizon arc matching Low-Poly Horizon -->
+  <circle cx="256" cy="430" r="245" fill="#BCE5F5" fill-opacity="0.06"/>
+  <circle cx="256" cy="430" r="185" fill="#EBF8FD" fill-opacity="0.06"/>
+  <!-- Tiny stars -->
+  <circle cx="112" cy="118" r="2.2" fill="#EAF6FC" fill-opacity="0.50"/>
+  <circle cx="392" cy="108" r="1.8" fill="#EAF6FC" fill-opacity="0.42"/>
+  <circle cx="426" cy="186" r="2.0" fill="#EAF6FC" fill-opacity="0.34"/>
+  <circle cx="88" cy="212" r="1.6" fill="#EAF6FC" fill-opacity="0.30"/>
+  <g transform="translate(88.0,149.2) scale(0.3360)" filter="url(#markGlow)">
+    <polygon points="200,200 300,0 400,200" fill="#3A648E" stroke="#3A648E" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="600,200 700,0 800,200" fill="#B2D6E8" stroke="#B2D6E8" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="100,400 200,200 300,400" fill="#628BAE" stroke="#628BAE" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="200,200 400,200 300,400" fill="#749CBD" stroke="#749CBD" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="300,400 400,200 500,400" fill="#527B9E" stroke="#527B9E" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="500,400 600,200 700,400" fill="#3A648E" stroke="#3A648E" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="600,200 800,200 700,400" fill="#749CBD" stroke="#749CBD" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="700,400 800,200 900,400" fill="#628BAE" stroke="#628BAE" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="0,600 100,400 200,600" fill="#3A648E" stroke="#3A648E" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="100,400 300,400 200,600" fill="#31567C" stroke="#31567C" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="300,400 500,400 400,600" fill="#B2D6E8" stroke="#B2D6E8" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="400,600 500,400 600,600" fill="#628BAE" stroke="#628BAE" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="500,400 700,400 600,600" fill="#749CBD" stroke="#749CBD" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="700,400 900,400 800,600" fill="#3A648E" stroke="#3A648E" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="800,600 900,400 1000,600" fill="#527B9E" stroke="#527B9E" stroke-width="2.0" stroke-linejoin="round"/>
+    <path d="M 0,600 L 300,0 L 500,400 L 700,0 L 1000,600 L 800,600 L 700,400 L 600,600 L 400,600 L 300,400 L 200,600 Z" fill="url(#sheen)" fill-opacity="0.30" stroke="#E5F4FC" stroke-opacity="0.36" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+</svg>

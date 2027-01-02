@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="72%">
+      <stop offset="0%" stop-color="#1E3563"/>
+      <stop offset="55%" stop-color="#121E3E"/>
+      <stop offset="100%" stop-color="#090F22"/>
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#98D0E7" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#4A83CA" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#973443" stop-opacity="0.50"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.60"/>
+      <stop offset="100%" stop-color="#171B54" stop-opacity="0.35"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feFlood flood-color="#58A4E6" flood-opacity="0.45" result="color"/>
+      <feComposite in="color" in2="blur" operator="in" result="g"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="208" fill="#172A52" fill-opacity="0.55" stroke="url(#ringGrad)" stroke-width="5"/>
+  <circle cx="256" cy="256" r="186" fill="none" stroke="#98D0E7" stroke-opacity="0.16" stroke-width="1.5"/>
+  <g transform="translate(100.0,154.4) scale(0.3120)" filter="url(#glow)">
+    <polygon points="200,200 300,0 400,200" fill="#2D5F9E" stroke="#2D5F9E" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="600,200 700,0 800,200" fill="#98D0E7" stroke="#98D0E7" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="100,400 200,200 300,400" fill="#4E85BF" stroke="#4E85BF" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="200,200 400,200 300,400" fill="#5D92C6" stroke="#5D92C6" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="300,400 400,200 500,400" fill="#4073AF" stroke="#4073AF" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="500,400 600,200 700,400" fill="#2D5F9E" stroke="#2D5F9E" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="600,200 800,200 700,400" fill="#5D92C6" stroke="#5D92C6" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="700,400 800,200 900,400" fill="#4E85BF" stroke="#4E85BF" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="0,600 100,400 200,600" fill="#2D5F9E" stroke="#2D5F9E" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="100,400 300,400 200,600" fill="#254E85" stroke="#254E85" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="300,400 500,400 400,600" fill="#98D0E7" stroke="#98D0E7" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="400,600 500,400 600,600" fill="#4E85BF" stroke="#4E85BF" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="500,400 700,400 600,600" fill="#5D92C6" stroke="#5D92C6" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="700,400 900,400 800,600" fill="#2D5F9E" stroke="#2D5F9E" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="800,600 900,400 1000,600" fill="#4073AF" stroke="#4073AF" stroke-width="2.0" stroke-linejoin="round"/>
+    <path d="M 0,600 L 300,0 L 500,400 L 700,0 L 1000,600 L 800,600 L 700,400 L 600,600 L 400,600 L 300,400 L 200,600 Z" fill="url(#sheen)" fill-opacity="0.34" stroke="#CFEBF7" stroke-opacity="0.42" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+</svg>
